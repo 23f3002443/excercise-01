@@ -1,0 +1,7 @@
+{
+  "prompt": "Aerial view looking straight down onto a vast shallow reef, split horizontally at the exact midpoint. The left half dense with living coral — vividly coloured staghorn, table coral, brain coral forms in electric blue, deep violet, burnt orange, living green, packed together like a city seen from above, teeming and intricate. The right half the same reef forms but bleached bone-white, ghost-pale, skeletal — same shapes but drained of all colour and life, silent. The split between the two halves is a clean, brutal, horizontal line, no gradient, no transition, like a before-after with no mercy. Shot at extreme wide angle, photorealistic, cinematic, shot on Hasselblad, deep shadow in the water below the coral. No text, no labels, no annotations, no people, no divers, no boats. --ar 4:5 --v 6.1 --style raw --q 2 --no thermometer, globe, chart, graph, bar, line, text, label, map, infographic, temperature gauge, melting ice, polar bear, human, diver, boat, grid, axis, legend",
+  "model": "DALL·E 3 via ChatGPT",
+  "dataset_name": "Australian Institute of Marine Science Long-Term Monitoring Program — Coral Cover",
+  "dataset_url": "https://www.aims.gov.au/research-topics/monitoring-and-discovery/reef-monitoring/great-barrier-reef-coral-solitude",
+  "insight": "The Great Barrier Reef lost approximately half its coral cover in the 2016–17 back-to-back mass bleaching events caused by record ocean heat."
+}
